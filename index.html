@@ -1,53 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>The Magic of the North</title>  
-  <link rel="stylesheet" href="css/style.css">
+	<meta charset="UTF-8">
+	<title>Photo Gallery</title>
+	<link rel="stylesheet" href="css/style.css">
+	<script src = "js/gallery.js"></script>
 </head>
+<body onload="addTabFocus()">
+	
+	<div id = "image">
+		Hover over an image below to display here.
+	</div>
+	
+	<img class="preview" 
+	     src="images/IMG_4196.JPG" 
+	     alt="Skógafoss waterfall in Iceland" 
+	     onmouseover="upDate(this)" 
+	     onmouseout="unDo()"
+	     onfocus="upDate(this)"
+	     onblur="unDo()">
+	
+	<img class="preview" 
+	     src="images/IMG_4305.JPG" 
+	     alt="Icelandic river flowing through a rocky landscape" 
+	     onmouseover="upDate(this)" 
+	     onmouseout="unDo()"
+	     onfocus="upDate(this)"
+	     onblur="unDo()">
+	
+	<img class="preview" 
+	     src="images/IMG_4410.JPG" 
+	     alt="Glacier lagoon with floating ice in Iceland" 
+	     onmouseover="upDate(this)" 
+	     onmouseout="unDo()"
+	     onfocus="upDate(this)"
+	     onblur="unDo()">
 
-<body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
-  <header>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="greenland.html">Greenland</a></li>
-        <li><a href="norwey.html">Norwey</a></li>
-        <li><a href="iceland.html">Iceland</a></li>
-      </ul>    
-    </nav>
-    <img src="images/IMG_7641.jpeg" width="200" alt="iceberg">  
-    <h1>Journey to Northern Lands</h1>
-  </header>
-  <main id="main-content">
-    <p>Traveling to the North is an escape into a world of raw nature and breathtaking silence. 
-      It is a place where the air is crisp, and every landscape looks like a masterpiece painted by nature itself.  </p>
+	<img class="preview" 
+	     src="images/IMG_4707.JPG" 
+	     alt="Waterfall surrounded by green cliffs" 
+	     onmouseover="upDate(this)" 
+	     onmouseout="unDo()"
+	     onfocus="upDate(this)"
+	     onblur="unDo()">
 
-    <section class="country-card">
-        <h2>Greenland: The Untouched Wilderness</h2>
-        <p><a href="https://visitgreenland.com/">Greenland</a> offers an authentic arctic experience with its colossal icebergs and deep blue fjords. It is a destination for true adventurers who want to explore the quiet beauty of the world's largest island.</p>
-    </section>
+	<img class="preview" 
+	     src="images/IMG_4696.JPG" 
+	     alt="Black sand beach at Reynisfjara in Iceland" 
+	     onmouseover="upDate(this)" 
+	     onmouseout="unDo()"
+	     onfocus="upDate(this)"
+	     onblur="unDo()">
 
-    <section class="country-card">
-        <h2>Norway: The Home of the Fjords</h2>
-        <p><a href="https://www.visitnorway.com/">Norwey</a> is famous for its iconic fjords that carve through steep, snow-capped mountains. From the magical Northern Lights in the winter to the Midnight Sun in the summer, this country never ceases to amaze.</p>
-    </section>    
-    
-  <section class="country-card">
-        <h2>Iceland: The Land of Fire and Ice</h2>
-        <p><a href="https://www.visiticeland.com/">Iceland</a> is a unique island where powerful volcanoes coexist with massive glaciers. Visitors can marvel at erupting geysers, relax in geothermal lagoons, and witness the incredible power of massive waterfalls.</p>
-    </section>  
-  </main>
+	<img class="preview" 
+	     src="images/IMG_6088.jpeg" 
+	     alt="Greenlandic fjord with mountains and calm water" 
+	     onmouseover="upDate(this)" 
+	     onmouseout="unDo()"
+	     onfocus="upDate(this)"
+	     onblur="unDo()">
 
-  <footer>
-    <p>This page was originally created as a final project for the <a
-        href="https://www.coursera.org/specializations/web-design"> Web Design for Everybody</a> Specialization.
-      </p>
-  </footer>
+	<img class="preview" 
+	     src="images/IMG_8837.jpeg" 
+	     alt="Northern lights glowing in the night sky" 
+	     onmouseover="upDate(this)" 
+	     onmouseout="unDo()"
+	     onfocus="upDate(this)"
+	     onblur="unDo()">
+
+	<img class="preview" 
+	     src="images/IMG_2064.JPG" 
+	     alt="Geirangerfjord in Norway with steep mountain slopes" 
+	     onmouseover="upDate(this)" 
+	     onmouseout="unDo()"
+	     onfocus="upDate(this)"
+	     onblur="unDo()">
+
+	<img class="preview" 
+	     src="images/IMG_1507.JPG" 
+	     alt="Glacier lake with blue water and snowy mountains" 
+	     onmouseover="upDate(this)" 
+	     onmouseout="unDo()"
+	     onfocus="upDate(this)"
+	     onblur="unDo()">
 
 </body>
-
 </html>
